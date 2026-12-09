@@ -145,7 +145,7 @@ bootctl list
 
 安装niri
 ```
-sudo pacman -S niri fuzzel otf-font-awesome wqy-zenhei firefox foot pipewire-pulse wireplumber thunar tumbler
+sudo pacman -S niri fuzzel otf-font-awesome wqy-microhei firefox foot pipewire-pulse wireplumber thunar tumbler swaybg git
 
 ```
 
