@@ -46,6 +46,10 @@ pacstrap -K /mnt base linux linux-firmware
 
 ```shell
 genfstab -U /mnt >> /mnt/etc/fstab
+
+UUID=dd6fd5dd-ed06-478a-8aaf-8354bb5763eb	/         	ext4      	rw,relatime	0 1
+UUID=5692-D1C4      	/boot     	vfat      	rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=ascii,shortname=mixed,utf8,errors=remount-ro	0 2
+UUID=5816A15916A13940	/home/sb	ntfs-3g	defaults,nofail,uid=1000,gid=982,windows_name	0	0
 ```
 
 切换目标系统
