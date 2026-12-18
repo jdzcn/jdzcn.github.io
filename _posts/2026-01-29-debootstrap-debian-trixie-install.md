@@ -62,6 +62,7 @@ blkid > /mnt/etc/fstab
 ```
 echo 'UUID=*** / ext4 defaults 0 1' >/mnt/etc/fstab
 UUID="" /boot/efi vfat defaults 0 2
+UUID=5816A15916A13940	/home/sb	ntfs-3g	defaults,nofail,uid=1000,gid=982,windows_name	0	0
 ```
 mount -a #验证fstab 
 切换新系统
